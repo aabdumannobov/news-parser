@@ -57,5 +57,5 @@ subjectivity → от 0 (объективно) до 1 (субъективно).
 ## 📦 Установка
 1. Клонируйте репозиторий:
 ```bash
-#git clone https://github.com/ТВОЙ_НИК/news-parser.git
+#git@github.com:aabdumannobov/news-parser.git
 cd news-parser
